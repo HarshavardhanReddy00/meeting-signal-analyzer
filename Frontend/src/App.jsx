@@ -13,7 +13,7 @@ function App() {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:5000/analyse",
+        "https://meeting-signal-analyzer.onrender.com/analyse",
         {
           transcript,
         }
